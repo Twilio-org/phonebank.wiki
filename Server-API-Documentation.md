@@ -124,3 +124,77 @@ POST /scripts/:id/questions
 ```
 GET /scripts/:id/questions
 ```
+
+## Contacts
+
+### Fields
+```
+id - unique contact ID
+first_name
+last_name
+email
+phone_number - unique E164 formatted phone number for contact
+external_id - optional external ID for contact
+```
+
+### Create a contact
+```
+POST /contacts
+- first_name
+- last_name
+- email
+- phone_number
+- external_id
+```
+
+## Retrieve a contact
+```
+GET /contact/:id
+```
+
+### Update a contact
+```
+PUT /contacts/:id
+- first_name
+- last_name
+- email
+- phone_number
+- external_id
+```
+
+
+## Contact Lists
+
+### Fields
+```
+id - unique contact list ID
+name - unique contact list name
+```
+
+### Create a contact list
+```
+POST /contactLists
+- name
+```
+
+### Retrieve all contact lists
+```
+GET /contactLists
+```
+
+### Retrieve a specific contact list
+```
+GET /contactLists/:id
+```
+
+### Update a contact list
+```
+PUT /contactLists/:id
+- name
+```
+
+### Add a contact to a contact list
+```
+POST /contactLists/:id/contacts
+- contact_id
+```
