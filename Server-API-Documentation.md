@@ -1,7 +1,7 @@
 # Server API Documentation
 
 ## Notes
-- Requests accept either path params or body params (in a JSON body)
+- Routes accept either path params and/or body params (in a JSON body)
 
 ## Auth
 
@@ -88,3 +88,16 @@ POST /scripts/:id/questions
 ```
 GET /scripts/:id/questions
 ```
+
+## Questions
+
+### Create new question
+```
+POST /questions
+- title - question title eg. Age
+- description - long form of question eg. How old are you?
+- type - [singleselect|multiselect|paragraph]
+- response - comma-separated responses for singleselect or multiselect type questions
+```
+### List all questions
+### Get question by ID
