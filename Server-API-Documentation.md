@@ -5,7 +5,7 @@
 
 ## Users
 
-### Fields
+### Properties
 ```
 id - unique user ID
 first_name - string
@@ -27,12 +27,10 @@ POST /auth/register
 
 ### Login
 ```
-POST /login
+POST /auth/login
 - email
 - password
 ```
-
-## Users
 
 ### Retrieve user details
 ```
@@ -55,6 +53,13 @@ PATCH /users/:id
 ```
 
 ## Scripts
+
+### Fields
+```
+name - internal name
+body - helper text for canvasser
+description - pre-survey body for canvasser to read out
+```
 
 ### Create new script
 ```
