@@ -1,5 +1,8 @@
 # Server API Documentation
 
+## Resources
+-[[Users|Users]]
+
 ## Notes
 - Routes accept either path params and/or body params (in a JSON body)
 
