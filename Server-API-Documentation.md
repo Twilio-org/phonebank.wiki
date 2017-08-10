@@ -15,10 +15,10 @@
 ### Properties
 ```
 id - unique user ID
-first_name - string
-last_name - string
-email - string - auth login for user account
-password - string - auth password for user account
+first_name
+last_name
+email - auth login for user account
+password - auth password for user account
 phone_number - string - E164 formatted phone number
 ```
 
@@ -43,6 +43,7 @@ POST /auth/login
 ```
 GET /users/:id
 ```
+Note: Password hash is not returned.
 
 ### Update user details
 ```
@@ -52,7 +53,7 @@ PUT /users/:id
 - email
 - phone_number
 ```
-Note: Updating password is not supported at this point.
+Note: Password updates are not supported at this point.
 
 ### Deactivate user
 ```
