@@ -92,18 +92,6 @@ PUT /scripts/:id
 DELETE /scripts/:id
 ```
 
-### Associate question with script
-```
-POST /scripts/:id/questions
-- question_id
-- sequence_number
-```
-
-### Get all script questions
-```
-GET /scripts/:id/questions
-```
-
 ## Questions
 
 ### Create new question
@@ -123,4 +111,16 @@ GET /questions
 ### Get question by ID
 ```
 GET /questions/:id
+```
+
+### Associate question with script
+```
+POST /scripts/:id/questions
+- question_id
+- sequence_number - sequential numbering of question in script
+```
+
+### Get all script questions
+```
+GET /scripts/:id/questions
 ```
