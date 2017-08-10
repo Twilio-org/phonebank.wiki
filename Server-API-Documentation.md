@@ -5,7 +5,6 @@
 
 ## Auth
 ### Registration
-Request
 ```
 POST /auth/register
 - first_name
@@ -20,4 +19,23 @@ POST /auth/register
 POST /login
 - email
 - password
+```
+
+## Users
+### Retrieve user details
+```
+GET /users/:id
+```
+### Update user details
+```
+PUT /users/:id
+- first_name
+- last_name
+- email
+- phone_number
+```
+Note: Updating password is not supported at this point.
+### Deactivate user
+```
+PATCH /users/:id
 ```
