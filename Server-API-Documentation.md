@@ -2,19 +2,20 @@
 
 ## Notes
 - Routes accept either path params and/or body params (in a JSON body)
+- All non-join objects will return `created_at`, `updated_at` and a unique `id` as common fields
 
 ## Resources
-- [Users](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#users)
-- [Scripts](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#scripts)
-- [Questions](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#questions)
-- [Contacts](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#contacts)
-- [Contact Lists](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#contact-lists)
+- [Users](#users)
+- [Scripts](#scripts)
+- [Questions](#questions)
+- [Contacts](#contacts)
+- [Contact Lists](#contact-lists)
+- [Campaigns](#campaigns)
 
 ## Users
 
 ### Properties
 ```
-id - unique user ID
 first_name
 last_name
 email - auth login for user account
@@ -137,7 +138,6 @@ GET /scripts/:id/questions
 
 ### Fields
 ```
-id - unique contact ID
 first_name
 last_name
 email
@@ -174,7 +174,6 @@ PUT /contacts/:id
 
 ### Fields
 ```
-id - unique contact list ID
 name - unique contact list name
 ```
 
@@ -204,4 +203,32 @@ PUT /contactLists/:id
 ```
 POST /contactLists/:id/contacts
 - contact_id
+```
+
+## Campaigns
+
+### Fields
+```
+- name - internal name
+- title - public title
+- description - public description
+- status - one of draft, active, pause or completed
+- script_id - script to associate with the campaign
+- contact_lists_id - contact list to associate with the campaign
+```
+
+### Create a campaign
+```
+POST /campaigns
+- name
+- title
+- description
+- status
+- script_id
+- contact_lists_id
+```
+
+### Retrieve all campaigns
+```
+GET /campaigns
 ```
