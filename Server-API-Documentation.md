@@ -3,7 +3,17 @@
 ## Notes
 - Routes accept either path params and/or body params (in a JSON body)
 
-## Auth
+## Users
+
+### Fields
+```
+id - unique user ID
+first_name - string
+last_name - string
+email - string - auth login for user account
+password - string - auth password for user account
+phone_number - string - E164 formatted phone number
+```
 
 ### Registration
 ```
