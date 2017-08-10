@@ -94,10 +94,18 @@ GET /scripts/:id/questions
 ### Create new question
 ```
 POST /questions
-- title - question title eg. Age
-- description - long form of question eg. How old are you?
-- type - [singleselect|multiselect|paragraph]
-- response - comma-separated responses for singleselect or multiselect type questions
+- title - string - question title eg. Age
+- description - string - long form of question eg. How old are you?
+- type - string - must be one of [singleselect|multiselect|paragraph]
+- response - string - (optional) comma-separated responses for singleselect or multiselect type questions
 ```
+
 ### List all questions
+```
+GET /questions
+```
+
 ### Get question by ID
+```
+GET /questions/:id
+```
