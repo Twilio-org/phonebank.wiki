@@ -1,7 +1,12 @@
 # Server API Documentation
 
 ## Resources
--[[Users|Users]]
+- [Users](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#users)
+- [Scripts](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#scripts)
+- [Questions](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#questions)
+- [Contacts](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#contacts)
+- [Contact Lists](https://github.com/Twilio-org/phonebank/wiki/Server-API-Documentation#contact-lists)
+
 
 ## Notes
 - Routes accept either path params and/or body params (in a JSON body)
