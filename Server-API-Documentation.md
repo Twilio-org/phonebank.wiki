@@ -209,12 +209,12 @@ POST /contactLists/:id/contacts
 
 ### Fields
 ```
-- name - internal name
-- title - public title
-- description - public description
-- status - one of draft, active, pause or completed
-- script_id - script to associate with the campaign
-- contact_lists_id - contact list to associate with the campaign
+name - internal name
+title - public title
+description - public description
+status - one of draft, active, pause or completed
+script_id - script to associate with the campaign
+contact_lists_id - contact list to associate with the campaign
 ```
 
 ### Create a campaign
